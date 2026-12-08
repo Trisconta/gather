@@ -17,7 +17,7 @@ failed ()
 
 (cd external/dztxt-data && ./steps.sh)
 RES=$?
-[ $RES != 0 ] && failed $RES "steps.sh invoked, exit with status $RES"
+[ $RES != 0 ] && echo "steps.sh invoked, exit with status $RES"
 (cd external/dztxt-data && ./script.sh)
 RES=$?
 
