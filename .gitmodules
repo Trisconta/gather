@@ -1,21 +1,21 @@
 [submodule "external/referral"]
 	path = external/referral
-	url = ../referral.git
+	url = ../referral
 [submodule "external/dzr-plays"]
 	path = external/dzr-plays
-	url = ../dzr-plays.git
+	url = ../dzr-plays
 [submodule "external/dzdb"]
 	path = external/dzdb
-	url = ../dzdb.git
+	url = ../dzdb
 [submodule "external/jadata-samples"]
 	path = external/jadata-samples
-	url = ../jadata-samples.git
+	url = ../jadata-samples
 [submodule "external/dz-artist"]
 	path = external/dz-artist
-	url = ../dz-artist.git
+	url = ../dz-artist
 [submodule "external/dztxt-data"]
 	path = external/dztxt-data
-	url = ../dztxt-data.git
+	url = ../dztxt-data
 [submodule "external/jad-links"]
 	path = external/jad-links
-	url = ../jad-links.git
+	url = ../jad-links
